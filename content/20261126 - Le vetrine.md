@@ -21,7 +21,7 @@ Ma veniamo ai manifestanti. Ce l'hanno fatta a fette per settimane con il proble
 ) 
 [Gucci, negozio devastato](https://torino.corriere.it/cronaca/20_ottobre_27/gucci-negozio-devastato-dei-gestori-danno-enorme-12f7a854-1830-11eb-8b6a-8e17b1e81f26.shtml)
 
-Attenzione, non cliccate sui link per non dare soldi ai giornalai.
+Attenzione, non cliccate sui link per non dare soldi ai giornalai. L'obiettivo era chiaramente quello di spostare l'attenzione dai temi cari a chi protestava per spostarla su temi legati ad un più sano rispetto della proprità privata ed insomma va bene che fa sempre più caldo ed in Palestina muoiono ma i manifestanti devono anche rendersi conto che il Sabato pomeriggio in centro c'è gente che lavora!
 
 E adesso cosa scopriamo? Che il problema delle vetrine rotte non appartiene per diritto esclusivo ai manifestanti che protestano ma a quanto pare è materia che riguarda la delinquenza comune e quindi va derubricato a fatto di poca importanza che non occuperà l'apertura dei tiggì. 
 
