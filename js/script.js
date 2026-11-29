@@ -275,5 +275,33 @@ if (document.getElementById("home-view")) {
   });
 }
 
+// Gestione palette del sito e preferenza persistente
+function applyTheme(theme) {
+  const validThemes = ["eink", "warm", "dark", "terminal", "gruvbox"];
+  const selectedTheme = validThemes.includes(theme) ? theme : "eink";
+
+  if (selectedTheme === "eink") {
+    document.documentElement.removeAttribute("data-theme");
+  } else {
+    document.documentElement.setAttribute("data-theme", selectedTheme);
+  }
+
+  const selector = document.getElementById("style-select");
+  if (selector) selector.value = selectedTheme;
+  localStorage.setItem("blog-theme", selectedTheme);
+}
+
+function initializeTheme() {
+  applyTheme(localStorage.getItem("blog-theme") || "eink");
+
+  const selector = document.getElementById("style-select");
+  if (selector) {
+    selector.addEventListener("change", event => applyTheme(event.target.value));
+  }
+}
+
 // Inizializzazione al caricamento della pagina
-document.addEventListener("DOMContentLoaded", loadArticles);
+document.addEventListener("DOMContentLoaded", () => {
+  initializeTheme();
+  loadArticles();
+});

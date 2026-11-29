@@ -18,7 +18,16 @@
     <header>
       <div class="top-bar">
         <span>EDIZIONE DIGITALE</span>
-        <span>E-INK READER MODE</span>
+        <label class="style-selector" for="style-select">
+          <span class="style-selector-label">Stile</span>
+          <select id="style-select" aria-label="Scegli lo stile del sito">
+            <option value="eink">Carta</option>
+            <option value="warm">Pergamena</option>
+            <option value="dark">Notte</option>
+            <option value="terminal">Terminal</option>
+            <option value="gruvbox">Gruvbox</option>
+          </select>
+        </label>
       </div>
       <h1 class="site-title" onclick="showHome()">Appunti partigiani</h1>
       
