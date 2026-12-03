@@ -208,6 +208,10 @@ header {
   background-color: var(--bg-card);
 }
 
+.tag-btn.tags-toggle {
+  border-style: dashed;
+}
+
 .tag-btn.active {
   background-color: var(--accent-green);
   border-color: var(--accent-green);
@@ -252,6 +256,64 @@ header {
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-card);
+}
+
+.social-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--accent-green);
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid var(--accent-green);
+  outline-offset: 4px;
+}
+
+.social-icon {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.social-icon-mastodon {
+  -webkit-mask-image: url("https://cdn.simpleicons.org/mastodon");
+  mask-image: url("https://cdn.simpleicons.org/mastodon");
+}
+
+.social-icon-pixelfed {
+  -webkit-mask-image: url("https://cdn.simpleicons.org/pixelfed");
+  mask-image: url("https://cdn.simpleicons.org/pixelfed");
 }
 
 .page-btn {
@@ -299,9 +361,9 @@ header {
 
 .card-excerpt {
   font-family: var(--font-serif);
-  font-size: 1.05rem;
+  font-size: 0.8rem;
   color: var(--text-primary);
-  line-height: 1.5;
+  line-height: 1;
   margin-bottom: 1rem;
 }
 

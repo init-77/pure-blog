@@ -3,8 +3,9 @@
    ========================================================================= */
 let articles = [];
 let activeTag = "tutti";
+let tagsExpanded = false;
 let currentPage = 1;
-const ARTICLES_PER_PAGE = 8;
+const ARTICLES_PER_PAGE = 6;
 const CONTENT_DIRECTORY_URL = new URL("../content/", document.currentScript.src);
 const ARTICLES_INDEX_URL = new URL("../content/articles.json", document.currentScript.src);
 
@@ -120,7 +121,14 @@ function renderTags() {
     article.tags.forEach(tag => tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1));
   });
 
-  container.innerHTML = tags.map(tag => `
+  const firstTags = tags.slice(0, 6);
+  let visibleTags = tagsExpanded ? tags : firstTags;
+
+  if (!tagsExpanded && activeTag !== "tutti" && !visibleTags.includes(activeTag)) {
+    visibleTags = [...visibleTags, activeTag];
+  }
+
+  container.innerHTML = visibleTags.map(tag => `
     <button
       class="tag-btn ${activeTag === tag ? 'active' : ''}"
       onclick="filterByTag('${tag}')">
@@ -129,6 +137,23 @@ function renderTags() {
         : `#${tag} (${tagCounts.get(tag) || 0})`}
     </button>
   `).join("");
+
+  if (tags.length > 6) {
+    container.insertAdjacentHTML("beforeend", `
+      <button
+        class="tag-btn tags-toggle"
+        type="button"
+        aria-expanded="${tagsExpanded}"
+        onclick="toggleExtraTags()">
+        ${tagsExpanded ? "Meno tag" : "Altri tag"}
+      </button>
+    `);
+  }
+}
+
+function toggleExtraTags() {
+  tagsExpanded = !tagsExpanded;
+  renderTags();
 }
 
 // Filtra gli articoli per tag
